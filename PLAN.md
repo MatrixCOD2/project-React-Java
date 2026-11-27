@@ -13,15 +13,15 @@
 ## Orden de Ejecución de Tareas
 
 ### Fase 1: Backend (Java + Spring Boot)
-- [ ] **1.** `BE-01-STACK-Y-ESTADO-ACTUAL.md` — Revisión de seguridad, encriptación, JWT y limpieza general.
+- [ ] **1.** `BE-01-STACK-Y-ESTADO-ACTUAL.md` — Auditoría del auth existente, nuevos campos de Usuario y roles globales (`rol_administrativo`).
 - [ ] **2.** `BE-02-BD-POSTGRESQL.md` — Migración de H2 a PostgreSQL usando variables de entorno.
-- [ ] **3.** `BE-03-CORS-Y-JWT-PAYLOAD.md` — Configuración de CORS para Angular y estructura de respuesta del Login.
-- *(Pendiente)* `BE-04-ROLES-Y-PERMISOS.md` — Se integrará cuando se confirmen los nombres de los roles.
+- [ ] **3.** `BE-03-CORS-Y-JWT-PAYLOAD.md` — Configuración de CORS para Angular y verificación de respuesta del Login.
+- [ ] **4.** `BE-04-ROLES-GRUPOS-Y-AUDITORIA.md` — Tablas de grupos (`JEFE_GRUPO` / `MIEMBRO_NORMAL`), auditoría automática y base de facturación.
 
 ### Fase 2: Frontend (Angular + TypeScript)
-- [ ] **4.** `FE-01-SETUP-Y-ESTRUCTURA.md` — Creación del proyecto Angular, entornos y estructura de carpetas.
-- [ ] **5.** `FE-02-ESTILOS-Y-TEMA-CLARO-OSCURO.md` — Configuración de variables CSS (`ESTILOS.md`) y `ThemeService`.
-- [ ] **6.** `FE-03-NAVBAR-Y-HOME.md` — Barra de navegación global (con interruptor de tema) y pantalla Home.
-- [ ] **7.** `FE-04-PANTALLAS-LOGIN-Y-SIGNUP.md` — Formularios reactivos de acceso y registro con validaciones.
-- [ ] **8.** `FE-05-AUTH-SERVICE-INTERCEPTOR-GUARDS.md` — Conexión con la API Java, manejo de JWT y protección de rutas.
-- *(Pendiente)* `FE-06-VISTAS-POR-ROL.md` — Se integrará una vez definidos los roles en el backend.
+- [ ] **5.** `FE-01-SETUP-Y-ESTRUCTURA.md` — Creación del proyecto Angular, entornos y estructura de carpetas.
+- [ ] **6.** `FE-02-ESTILOS-Y-TEMA-CLARO-OSCURO.md` — Configuración de variables CSS (`ESTILOS.md`) y `ThemeService`.
+- [ ] **7.** `FE-03-NAVBAR-Y-HOME.md` — Barra de navegación global (con interruptor de tema) y pantalla Home.
+- [ ] **8.** `FE-04-PANTALLAS-LOGIN-Y-SIGNUP.md` — Formularios reactivos de acceso y registro con validaciones.
+- [ ] **9.** `FE-05-AUTH-SERVICE-INTERCEPTOR-GUARDS.md` — Conexión con la API Java, manejo de JWT y protección de rutas.
+- [ ] **10.** `FE-06-VISTAS-PERFIL-Y-GESTION-GRUPO.md` — Edición de perfil de usuario, gestión de subordinados para Jefe de Grupo y base admin.
